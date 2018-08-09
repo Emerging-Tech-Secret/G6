@@ -21,23 +21,6 @@
       width: 180,
       height: 120
     });
-    G6.registerNode('custom', {
-      draw(item) {
-        const group = item.getGraphicGroup();
-        let keyShape;
-        for (let i = 0; i < 20; i++) {
-          keyShape = group.addGroup().addShape('circle', {
-            attrs: {
-              x: 0,
-              y: i * 12,
-              r: i * 4,
-              fill: 'rgba(29,109,29, 0.1)'
-            }
-          });   
-        }
-        return keyShape;
-      }
-    });
     const data = {
       nodes: [{
         id: 'node0',
