@@ -7,69 +7,39 @@
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <script src="./assets/jquery-3.2.1.min.js"></script>
   <script src="../build/g6.js"></script>
-  <script src="../build/plugin.layout.forceAtlas2.js"></script>
-  <script src="../build/plugin.layout.circle.js"></script>
-  <script src="../build/plugin.util.dataCleaner.js"></script>
-  <script src="../build/plugin.layout.dagre.js"></script>
-  <script src="../build/plugin.tool.tooltip.js"></script>
+  <script src="../build/plugins.js"></script>
   <title>测试</title>
 </head>
 
 <body>
   <div id="mountNode"></div>
   <script>
-    const plugin = new G6.Plugins['tool.tooltip']();
+    const plugin = new G6.Plugins['tool.grid']()
     const data = {
       nodes: [{
         id: 'node1',
         x: 100,
-        y: 200,
-        title: 'aaa',
+        y: 200
       }, {
         id: 'node2',
         x: 300,
-        y: 200,
-        title: 'bbb',
+        y: 200
       }],
       edges: [{
         target: 'node2',
-        source: 'node1',
+        source: 'node1'
       }]
     };
     const graph = new G6.Graph({
       container: 'mountNode',
       width: 500,
       height: 500,
-      plugins: [ plugin ]
-    });
-    graph.node({
-      tooltip(model) {
-        return [
-          ['id', model.id],
-          ['x', model.x],
-          ['y', model.y],
-          ['标题', model.title]
-        ];
+      modes: {
+        default: ['panCanvas', 'wheelZoom']
       },
-      label(model) {
-        return model.title;
-      }
-    });
-    graph.edge({
-      tooltip(model) {
-        return [
-          ['来源', model.source],
-          ['去向', model.target],
-          ['标题', model.title]
-        ];
-      }
+      plugins: [plugin]
     });
     graph.read(data);
-    setTimeout(()=>{
-      graph.update('node1', {
-        title: 'sss'
-      });
-    }, 1000);
   </script>
 </body>
 </html>
