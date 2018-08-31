@@ -14,95 +14,77 @@
 <body>
   <div id="mountNode"></div>
   <script>
-const dagre = new G6.Plugins['layout.dagre']({
-  rankdir: 'LR',
-  ranksep: 72
-});
-G6.registerNode('custom', {
-  anchor(item) {
-    const outEdges = item.getOutEdges();
-    const inEdges = item.getInEdges();
-    if(outEdges.length > 1) {
-      return [
-        [0, 0.5],
-        [0.5, 1],
-        [0.5, 0]
-      ];
-    }
-    if (inEdges.length > 1) {
-      return [
-        [1, 0.5],
-        [0.5, 1],
-        [0.5, 0]
-      ];
-    }
-    return [
-      [0, 0.5],
-      [1, 0.5],
-      [0.5, 1],
-      [0.5, 0]
-    ];
-  }
-});
-const data = {
-  nodes: [{
-    id: 'node1',
- },{
-    id: 'node2',
- },{
-    id: 'node3',
- },{
-    id: 'node4',
- },{
-    id: 'node5',
- },{
-    id: 'node6',
- }],
-  edges: [{
-    source: 'node1',
-    target: 'node2'
- },{
-    source: 'node2',
-    target: 'node3'
- },{
-    source: 'node2',
-    target: 'node4'
- },{
-    source: 'node4',
-    target: 'node5'
- },{
-    source: 'node3',
-    target: 'node5'
- },{
-    source: 'node5',
-    target: 'node6'
- }]
-};
-const graph = new G6.Graph({
-  container: 'mountNode',
-  width: 500,
-  height: 500,
-  fitView: 'cc',
-  plugins: [dagre]
-});
-graph.node({
-  size: 10,
-  style: {
-    lineWidth: 6,
-    strokeOpacity: 0
-  }
-});
-graph.node({
-  shape: 'custom',
-  label(model) {
-    return model.id;
-  },
-  labelOffsetY: 12
-});
-graph.edge({
-  shape: 'polyline'
-});
-graph.read(data);
+    $.getJSON('./assets/data/usa-president.json', table => {
+      // table.forEach(sub=>{
+      //   sub.age_decade = parseInt(sub.age_decade/10)*10;
+      // });
+      // console.log(JSON.stringify(table, null, '  '));
+      
+      // table combine field value view
+      setTimeout(()=>{
+        const combineFieldViewCfg = {
+          combine({ field, value }) {
+            return field + value;
+          }
+        };
+
+        // table full view cfg
+        const fullViewCfg = {
+          combine({ field, value,colIndex,rowIndex }) {
+            return field + value + colIndex + rowIndex;
+          }
+        };
+
+        const sankeyPlugin = new G6.Plugins['template.tableSankey']({
+          table,
+          fields: ['president', 'birth_place', 'age_decade', 'party', 'sgin'],
+          onBeforeRender(graph) {
+            graph.node({
+              color(model) {
+                const colors = ['#FD8C3D', '#D83F43', '#F7BED6', '#E487C7', '#46A848', '#D83F43', '#3B85BA', '#48335B', '#B7CDE9'];
+                return colors[model.rowIndex%10];
+              },
+              style: {
+                stroke: '#616161'
+              }
+            });
+            graph.edge({
+              style: {
+                stroke: 'rgb(0, 0, 0)',
+                strokeOpacity: 0.2
+              }
+            });
+          },
+          ...fullViewCfg
+        })
+        const graph = new G6.Graph({
+          container: 'mountNode',
+          height: 600,
+          fitView: 'cc',
+          animate: true,
+          plugins: [sankeyPlugin]
+        });
+        setTimeout(()=>{
+          sankeyPlugin.change(combineFieldViewCfg);
+        }, 2000);
+        setTimeout(()=>{
+          sankeyPlugin.change({
+            fields: ['president', 'birth_place', 'party', 'sgin'],
+          });
+        }, 4000);
+        setTimeout(()=>{
+          sankeyPlugin.change({
+            fields: ['president', 'birth_place', 'party'],
+          });
+        }, 6000);
+        setTimeout(()=>{
+          sankeyPlugin.change({
+            fields: ['president', 'birth_place', 'party', 'age_decade'],
+          });
+        }, 8000);
+      }, 0);
+
+    });
   </script>
 </body>
 </html>
