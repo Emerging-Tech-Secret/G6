@@ -16,7 +16,7 @@
 <script src="assets/hierarchy.js"></script>
 <script src="../build/g6.js"></script>
 <script>
-  let currentLayout = 'dendrogram';
+  let currentLayout = 'compactBox';
   const layouts = {
     dendrogram: {
       type: 'dendrogram',
@@ -28,6 +28,7 @@
     compactBox: {
       type: 'compactBox',
       direction: 'LR',
+      fixedPosition: true,
       getId(d) { return d.id; },
       getHeight() { return 16 },
       getWidth() { return 16 },
@@ -52,7 +53,7 @@
       default: ['collapse-expand', 'drag-canvas']
     },
     fitView: true,
-    layout: layouts.dendrogram
+    layout: layouts.compactBox
   });
   graph.node(node => {
     return {
