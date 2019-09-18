@@ -20,8 +20,8 @@ const data = {
   ]
 };
 
-describe('random by default', () => {
-  it('new graph without layout', () => {
+describe('random', () => {
+  it('new graph without layout, random by default', () => {
     const graph = new G6.Graph({
       container: div,
       width: 500,
@@ -33,5 +33,21 @@ describe('random by default', () => {
     expect(graph.getNodes()[0].getModel().y).not.to.be.undefined;
     expect(graph.getNodes()[1].getModel().x).not.to.be.undefined;
     expect(graph.getNodes()[1].getModel().y).not.to.be.undefined;
+    graph.destroy();
+  });
+  it('new graph with random layout', () => {
+    const graph = new G6.Graph({
+      container: div,
+      layout: { type: 'random' },
+      width: 500,
+      height: 500
+    });
+    graph.data(data);
+    graph.render();
+    expect(graph.getNodes()[0].getModel().x).not.to.be.undefined;
+    expect(graph.getNodes()[0].getModel().y).not.to.be.undefined;
+    expect(graph.getNodes()[1].getModel().x).not.to.be.undefined;
+    expect(graph.getNodes()[1].getModel().y).not.to.be.undefined;
+    graph.destroy();
   });
 });
