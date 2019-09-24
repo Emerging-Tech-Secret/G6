@@ -9,10 +9,10 @@ Shape.registerNode('ellipse', {
   options: {
     // 默认配置
     default: {
-      rx: 80,
-      ry: 40,
-      fill: '#40a9ff',
-      stroke: '#91d5ff',
+      rx: 60,
+      ry: 30,
+      stroke: '#69c0ff',
+      fill: '#e6f7ff',
       lineWidth: 1,
       x: 0,
       y: 0,
@@ -20,13 +20,12 @@ Shape.registerNode('ellipse', {
       labelCfg: {
         style: {
           fill: '#595959'
-        },
-        offset: 25
+        }
       },
       // 节点中icon配置
       icon: {
         // 是否显示icon，值为 false 则不渲染icon
-        show: true,
+        show: false,
         // icon的地址，可以是字符串或Image
         img: 'https://gw.alipayobjects.com/zos/basement_prod/012bcf4f-423b-4922-8c24-32a89f8c41ce.svg',
         width: 36,
@@ -58,31 +57,18 @@ Shape.registerNode('ellipse', {
   },
   shapeType: 'ellipse',
   // 文本位置
-  labelPosition: 'bottom',
-  drawLabel(cfg, group) {
-    const customStyle = this.getCustomConfig(cfg) || {};
-    const defaultConfig = customStyle.default || {};
-    const labelCfg = deepMix({}, this.options.default.labelCfg, defaultConfig.labelCfg, cfg.labelCfg);
-    const labelStyle = this.getLabelStyle(cfg, labelCfg, group);
-    const label = group.addShape('text', {
-      attrs: labelStyle
-    });
-    return label;
-  },
+  labelPosition: 'center',
   drawShape(cfg, group) {
     const customStyle = this.getCustomConfig(cfg) || {};
     const defaultConfig = customStyle.default;
     const style = deepMix({}, this.options.default, defaultConfig, cfg.style);
 
     // 使用用户配置的size大小
-    const { rx, ry, linkPoints, icon } = style;
+    const { linkPoints, icon, ...ellipseStyle } = style;
 
+    const { rx, ry } = ellipseStyle;
     const keyShape = group.addShape('ellipse', {
-      attrs: {
-        rx,
-        ry,
-        ...style
-      }
+      attrs: ellipseStyle
     });
 
     const { width, height, show } = icon;
@@ -92,7 +78,8 @@ Shape.registerNode('ellipse', {
           x: -width / 2,
           y: -height / 2,
           ...icon
-        }
+        },
+        className: 'ellipse-icon'
       });
 
       image.set('capture', false);
@@ -110,7 +97,8 @@ Shape.registerNode('ellipse', {
           fill: anchorFill,
           stroke: anchorStroke,
           lineWidth: borderWidth
-        }
+        },
+        className: 'ellipse-anchor-left'
       });
     }
 
@@ -124,7 +112,8 @@ Shape.registerNode('ellipse', {
           fill: anchorFill,
           stroke: anchorStroke,
           lineWidth: borderWidth
-        }
+        },
+        className: 'ellipse-anchor-right'
       });
     }
 
@@ -138,7 +127,8 @@ Shape.registerNode('ellipse', {
           fill: anchorFill,
           stroke: anchorStroke,
           lineWidth: borderWidth
-        }
+        },
+        className: 'ellipse-anchor-top'
       });
     }
 
@@ -152,10 +142,107 @@ Shape.registerNode('ellipse', {
           fill: anchorFill,
           stroke: anchorStroke,
           lineWidth: borderWidth
-        }
+        },
+        className: 'ellipse-anchor-bottom'
       });
     }
 
     return keyShape;
+  },
+  /**
+   * 获取节点宽高
+   * @internal 返回节点的大小，以 [width, height] 的方式维护
+   * @param  {Object} cfg 节点的配置项
+   * @return {Array} 宽高
+   */
+  getSize(cfg) {
+    const customStyle = this.getCustomConfig(cfg) || {};
+    const defaultConfig = customStyle.default;
+    const style = deepMix({}, this.options.default, defaultConfig, cfg.style);
+    const { rx, ry } = style;
+
+    return [ 2 * rx, 2 * ry ];
+  },
+  update(cfg, item) {
+    const customStyle = this.getCustomConfig(cfg) || {};
+    const defaultConfig = customStyle.default || {};
+    const style = deepMix({}, this.options.default, defaultConfig, cfg.style);
+    const { icon, linkPoints, labelCfg: defaultLabelCfg, ...ellipseStyle } = style;
+
+    const { rx, ry } = ellipseStyle;
+    const keyShape = item.get('keyShape');
+
+    keyShape.attr(ellipseStyle);
+
+    const group = item.getContainer();
+
+    const labelCfg = deepMix({}, defaultLabelCfg, cfg.labelCfg);
+    const labelStyle = this.getLabelStyle(cfg, labelCfg, group);
+    const text = group.findByClassName('node-label');
+    if (text) {
+      text.attr({
+        ...labelStyle
+      });
+    }
+
+    const ellipseIcon = group.findByClassName('ellipse-icon');
+    const { width: w, height: h } = icon;
+    if (ellipseIcon) {
+      ellipseIcon.attr({
+        x: -w / 2,
+        y: -h / 2,
+        ...icon
+      });
+    }
+
+    const { size, fill: anchorFill, stroke: anchorStroke, lineWidth: borderWidth } = linkPoints;
+
+    const anchorLeft = group.findByClassName('ellipse-anchor-left');
+    if (anchorLeft) {
+      anchorLeft.attr({
+        x: -rx,
+        y: 0,
+        r: size,
+        fill: anchorFill,
+        stroke: anchorStroke,
+        lineWidth: borderWidth
+      });
+    }
+
+    const anchorRight = group.findByClassName('ellipse-anchor-right');
+    if (anchorRight) {
+      anchorRight.attr({
+        x: rx,
+        y: 0,
+        r: size,
+        fill: anchorFill,
+        stroke: anchorStroke,
+        lineWidth: borderWidth
+      });
+    }
+
+    const anchorTop = group.findByClassName('ellipse-anchor-top');
+    if (anchorTop) {
+      anchorTop.attr({
+        x: 0,
+        y: -ry,
+        r: size,
+        fill: anchorFill,
+        stroke: anchorStroke,
+        lineWidth: borderWidth
+      });
+    }
+
+    const anchorBottom = group.findByClassName('ellipse-anchor-bottom');
+    if (anchorBottom) {
+      anchorBottom.attr({
+        x: 0,
+        y: ry,
+        r: size,
+        fill: anchorFill,
+        stroke: anchorStroke,
+        lineWidth: borderWidth
+      });
+    }
   }
 }, 'single-shape');
