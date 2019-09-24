@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+  <head>
+    <meta charset="UTF-8">
+    <title>通过实例化布局对象的方式更改节点位置</title>
+  </head>
+  
+  <body>
+    <div id="tip">通过实例化布局的方式更改节点位置，而非将布局方法配置到图上。此机制方便外部使用。</div>
+    <div id="mountNode"></div>
+    <script src="../build/g6.js"></script>
+    <script>
+      const data = {
+        "nodes": [{
+          "id": "0",
+          "label": "0"
+        },
+        {
+          "id": "1",
+          "label": "1"
+        },
+        {
+          "id": "2",
+          "label": "2"
+        },
+        {
+          "id": "3",
+          "label": "3"
+        },
+        {
+          "id": "4",
+          "label": "4"
+        },
+        {
+          "id": "5",
+          "label": "5"
+        },
+        {
+          "id": "6",
+          "label": "6"
+        },
+        {
+          "id": "7",
+          "label": "7"
+        },
+        {
+          "id": "8",
+          "label": "8"
+        },
+        {
+          "id": "9",
+          "label": "9"
+        }],
+        "edges": [{
+          "source": "0",
+          "target": "1"
+        },
+        {
+          "source": "0",
+          "target": "2"
+        },
+        {
+          "source": "0",
+          "target": "3"
+        },
+        {
+          "source": "0",
+          "target": "4"
+        },
+        {
+          "source": "0",
+          "target": "5"
+        },
+        {
+          "source": "0",
+          "target": "7"
+        },
+        {
+          "source": "0",
+          "target": "8"
+        },
+        {
+          "source": "0",
+          "target": "9"
+        },
+        {
+          "source": "2",
+          "target": "3"
+        },
+        {
+          "source": "4",
+          "target": "5"
+        },
+        {
+          "source": "4",
+          "target": "6"
+        },
+        {
+          "source": "5",
+          "target": "6"
+        }]
+      };
+      
+      const radialLayout = new G6.Layout['radial']({
+        focusNode: '0',
+        unitRadius: 100,
+        center: [ 500, 300 ],
+        preventOverlap: true,
+        nodeSize: 20
+      });
+      radialLayout.init(data);
+      radialLayout.excute();
+
+      const graph = new G6.Graph({
+        container: 'mountNode',
+        width: 1000,
+        height: 600,
+        modes: {
+          default:
+            ['drag-node']
+        },
+        defaultNode: {
+          size: [20, 20],
+          color: 'steelblue'
+        },
+        defaultEdge: {
+          size: 1,
+          color: '#e2e2e2'
+        },
+        nodeStyle: {
+          default:
+          {
+            lineWidth:
+            2,
+            fill: '#fff'
+          },
+          selected: {
+            fill: 'steelblue'
+          }
+        },
+        edgeStyle: {
+          default:
+          {
+            endArrow:
+            {
+              path:
+              'M 4,0 L -4,-4 L -4,4 Z',
+              d: 4
+            }
+          }
+        }
+      });
+      graph.data(data);
+      graph.render();
+
+    </script>
+  </body>
+
+</html>
