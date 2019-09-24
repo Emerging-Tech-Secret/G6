@@ -389,70 +389,6 @@
         }]
       };
 
-      const data2 = {
-        "nodes": [{
-          "id": "0",
-          "label": "0",
-          "x": 100,
-          "y": 20
-        },
-        {
-          "id": "1",
-          "label": "1",
-          "x": 10,
-          "y": 210
-        },
-        {
-          "id": "2",
-          "label": "2",
-          "x": 150,
-          "y": 100
-        },
-        {
-          "id": "3",
-          "label": "3",
-          "x": 120,
-          "y": 100
-        },
-        {
-          "id": "4",
-          "label": "4",
-          "x": 50,
-          "y": 250
-        },
-        {
-          "id": "5",
-          "label": "5",
-          "x": 130,
-          "y": 50
-        }],
-        "edges": [{
-          "id": "e1",
-          "source": "0",
-          "target": "1"
-        },
-        {
-          "id": "e2",
-          "source": "0",
-          "target": "2"
-        },
-        {
-          "id": "e3",
-          "source": "0",
-          "target": "3"
-        },
-        {
-          "id": "e4",
-          "source": "0",
-          "target": "4"
-        },
-        {
-          "id": "e5",
-          "source": "0",
-          "target": "5"
-        }]
-      }
-
       const graph = new G6.Graph({
         container: 'mountNode',
         width: 1000,
@@ -490,55 +426,52 @@
       layoutMethodsTranslation();
       setInterval(() => {
         layoutMethodsTranslation();
-      },
-      10500);
+      }, 10500);
 
       function layoutMethodsTranslation() {
         setTimeout(() => {
-          graph.changeLayout('mds');
-        },
-        1000);
+          graph.updateLayout('mds');
+        }, 1000);
 
         setTimeout(() => {
-          graph.changeLayout('fruchterman');
-        },
-        2500);
+          graph.updateLayout('fruchterman');
+        }, 2500);
 
         setTimeout(() => {
-          graph.changeLayout('force', {
+          graph.updateLayout({
+            type: 'force',
             linkDistance: 50,
             preventOverlap: true,
             nodeSize: 30
           });
-        },
-        4500);
+        }, 4500);
 
         setTimeout(() => {
-          graph.changeLayout('circular', {
+          graph.updateLayout({
+            type: 'circular',
             radius: 100,
             startAngle: Math.PI / 4,
             endAngle: Math.PI,
             divisions: 5,
             ordering: 'degree'
           });
-        },
-        7000);
+        }, 7000);
 
         setTimeout(() => {
-          graph.changeLayout('radial', {
+          graph.updateLayout({
+            type: 'radial',
             preventOverlap: true,
             nodeSize: 20
           });
-        },
-        8500);
+        }, 8500);
 
         setTimeout(() => {
-          graph.changeLayout('random', {
+          graph.updateLayout({
+            type: 'random',
             preventOverlap: true,
             nodeSize: 20
           });
-        },
-        10000);
+        }, 10000);
       }
     </script>
   </body>
