@@ -1,56 +1,31 @@
 import G6 from '@antv/g6';
 
-G6.registerNode('selfCircle', {
-  drawShape(cfg, group) {
-    const style = this.getShapeStyle(cfg);
-    const keyShape = group.addShape('circle', {
-      attrs: style
-    });
-    return keyShape;
-  },
-  afterDraw(cfg, group) {
-    const shape = group.addShape('rect', {
-      attrs: {
-        x: 0,
-        y: 0,
-        width: 20,
-        height: 30,
-        fill: 'blue'
-      }
-    });
-    return shape;
-  }
-}, 'circle');
-
-const nodes = [];
-for (let i = 0; i < 500; i++) {
-  nodes.push({
-    id: `node-${i}`,
-    label: `label-${i}`,
-    x: Math.random() * 650,
-    y: Math.random() * 550
-  });
-}
 const data = {
-  nodes
+  nodes: [
+    {
+      id: 'rect',
+      label: 'rect',
+      x: 250,
+      y: 150
+    }
+  ]
 };
 
 const graph = new G6.Graph({
   container: 'container',
-  width: 800,
-  height: 600,
+  width: 500,
+  height: 500,
   defaultNode: {
     shape: 'rect',
-    size: [ 60, 30 ],
-    color: 'green',
+    size: [ 160, 80 ],
     style: {
-      // fill: 'red',
-      // stroke: '#eaff8f',
-      lineWidth: 5
+      fill: '#69c0ff',
+      stroke: '#bae7ff',
+      lineWidth: 3
     },
     labelCfg: {
       style: {
-        fill: '#9254de',
+        fill: '#fff',
         fontSize: 18
       }
     },
@@ -60,45 +35,28 @@ const graph = new G6.Graph({
       left: true,
       right: true,
       size: 5,
-      fill: '#fff'
-    }
-  },
-  nodeStateStyles: {
-    hover: {
-      fill: '#d3adf7'
+      fill: '#fff',
+      lineWidth: 1,
+      stroke: '#72CC4A'
     }
   },
   modes: {
-    default: [ 'drag-canvas', 'drag-node', {
-      type: 'brush-select',
-      trigger: 'ctrl'
-    }]
+    default: [ 'drag-canvas', 'drag-node' ]
+  },
+  nodeStateStyles: {
+    // 鼠标hover状态下的配置
+    hover: {
+      // fillOpacity: 0.8
+    },
+    // 选中节点状态下的配置
+    selected: {
+      lineWidth: 5
+    }
   }
 });
 
 graph.data(data);
 graph.render();
-
-graph.on('node:click', evt => {
-  const { item } = evt;
-  graph.setItemState(item, 'select', true);
-  graph.updateItem(item, {
-    size: [ 260, 130 ],
-    style: {
-      opacity: 0.6
-    },
-    preRect: {
-      fill: 'blue'
-    },
-    linkPoints: {
-      fill: '#fff',
-      size: 5
-    },
-    stateIcon: {
-      img: 'https://gw.alipayobjects.com/zos/basement_prod/c781088a-c635-452a-940c-0173663456d4.svg'
-    }
-  });
-});
 
 graph.on('node:mouseenter', evt => {
   const { item } = evt;
@@ -110,11 +68,7 @@ graph.on('node:mouseleave', evt => {
   graph.setItemState(item, 'hover', false);
 });
 
-// graph.addItem('group', {
-//   nodes: ['image', 'triangle'],
-//   type: 'rect',
-//   zIndex: 0,
-//   title: {
-//     text: '名称'
-//   }
-// })
+graph.on('node:click', evt => {
+  const { item } = evt;
+  graph.setItemState(item, 'selected', true);
+});
