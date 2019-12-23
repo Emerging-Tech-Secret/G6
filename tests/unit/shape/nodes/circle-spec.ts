@@ -199,4 +199,215 @@ describe.only('circle test', () => {
       expect(graph.destroyed).toBe(true);
     });
   });
+
+  describe('update', () => {
+    it('update styles', () => {
+      const graph = new Graph({
+        container: div,
+        width: 500,
+        height: 500,
+        pixelRatio: 2,
+        defaultNode: {
+          shape: 'circle',
+          size: 50,
+          style: {
+            fill: 'red',
+            stroke: '#ccc',
+            lineWidth: 5
+          },
+          icon: {
+            show: true
+          }
+        }
+      });
+      const data = {
+        nodes: [
+          {
+            id: 'node',
+            label: 'circle',
+            x: 200,
+            y: 100
+          }
+        ]
+      };
+      graph.data(data);
+      graph.render();
+
+      const nodes = graph.getNodes();
+      const node = nodes[0];
+      node.update({
+        size: 30,
+        color: 'black',
+        style: {
+          fill: 'steelblue'
+        }
+      })
+      const group = node.get('group');
+      expect(group.getCount()).toEqual(3);
+      const keyShape = node.getKeyShape();
+      expect(keyShape.attr('r')).toBe(15);
+      expect(keyShape.attr('fill')).toBe('steelblue');
+      expect(keyShape.attr('lineWidth')).toBe(5);
+
+      graph.destroy();
+      expect(graph.destroyed).toBe(true);
+    });
+    it('update icon', () => {
+
+      const graph = new Graph({
+        container: div,
+        width: 500,
+        height: 500,
+      });
+      const data = {
+        nodes: [
+          {
+            id: 'node',
+            label: 'circle',
+            x: 200,
+            y: 100
+          }
+        ]
+      };
+      graph.data(data);
+      graph.render();
+
+      const nodes = graph.getNodes();
+      const node = nodes[0];
+      const newImg = 'https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*mt47RKxGy8kAAAAAAAAAAABkARQnAQ';
+      node.update({
+        icon: {
+          show: true,
+          img: newImg,
+          width: 50,
+          height: 50
+        }
+      })
+      let group = node.get('group');
+      expect(group.getCount()).toEqual(3);
+      const icon = group.find(g => {
+        return g.get('className') === 'circle-icon';
+      });
+      expect(icon.attr('width')).toEqual(50);
+      expect(icon.attr('x')).toEqual(-25);
+      expect(icon.attr('y')).toEqual(-25);
+      expect(icon.attr('img')).toEqual(newImg);
+      
+      node.update({
+        icon: {
+          width: 80,
+        }
+      })
+      group = node.get('group');
+      expect(group.getCount()).toEqual(3);
+      expect(icon.attr('width')).toEqual(80);
+      expect(icon.attr('x')).toEqual(-40);
+      
+      node.update({
+        icon: {
+          show: false
+        }
+      })
+      group = node.get('group');
+      expect(group.getCount()).toEqual(2);
+      graph.destroy();
+      expect(graph.destroyed).toBe(true);
+    });
+    it('update label', () => {
+      const graph = new Graph({
+        container: div,
+        width: 500,
+        height: 500
+      });
+      const data = {
+        nodes: [
+          {
+            id: 'node',
+            label: 'old circle label',
+            x: 200,
+            y: 100
+          }
+        ]
+      };
+      graph.data(data);
+      graph.render();
+
+      const nodes = graph.getNodes();
+      const node = nodes[0];
+      const group = node.get('group');
+      node.update({
+        label: 'new circle label',
+        labelCfg: {
+          style: {
+            fill: '#ff0'
+          }
+        }
+      })
+
+      const label = group.find(g => {
+        return g.get('className') === 'node-label';
+      });
+      expect(label).not.toEqual(null);
+      expect(label.attr('text')).toEqual('new circle label');
+      expect(label.attr('fill')).toEqual('#ff0');
+
+      // test if it will keep the current fill without setting
+      node.update({
+        labelCfg: {
+          position: 'center',
+          style: {
+            stroke: 'black',
+            lineWidth: 3
+          }
+        }
+      });
+      expect(label.attr('text')).toEqual('new circle label');
+      expect(label.attr('fill')).toEqual('#ff0');
+      expect(label.attr('stroke')).toEqual('black');
+      expect(label.attr('lineWidth')).toEqual(3);
+
+      graph.destroy();
+      expect(graph.destroyed).toBe(true);
+    });
+    it('update label from none', () => {
+      const graph = new Graph({
+        container: div,
+        width: 500,
+        height: 500
+      });
+      const data = {
+        nodes: [
+          {
+            id: 'node',
+            x: 200,
+            y: 100
+          }
+        ]
+      };
+      graph.data(data);
+      graph.render();
+
+      const nodes = graph.getNodes();
+      const node = nodes[0];
+      const group = node.get('group');
+      node.update({
+        label: 'new circle label',
+        labelCfg: {
+          style: {
+            fill: '#ff0'
+          }
+        }
+      })
+
+      const label = group.find(g => {
+        return g.get('className') === 'node-label';
+      });
+      expect(label).not.toEqual(null);
+      expect(label.attr('text')).toEqual('new circle label');
+      expect(label.attr('fill')).toEqual('#ff0');
+
+      graph.destroy();
+      expect(graph.destroyed).toBe(true);
+    });
+  });
 });
