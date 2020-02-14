@@ -2,9 +2,7 @@
   "nodes": [
     {
       "id": "27800994",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "7e023446a248dd2e873ede3a08eeadc5",
         "registCapi": "5000.0",
@@ -18,9 +16,7 @@
     },
     {
       "id": "13956312",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0023",
         "registCapi": "21000.0",
@@ -34,9 +30,7 @@
     },
     {
       "id": "71848026",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0109",
         "role": "自然人股东",
@@ -48,9 +42,7 @@
     },
     {
       "id": "44830398",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0083",
         "registCapi": "1000.0",
@@ -64,9 +56,7 @@
     },
     {
       "id": "47387343",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "d64da78333777354bf3634e371d736a6",
         "registCapi": "0.0",
@@ -80,9 +70,7 @@
     },
     {
       "id": "26295729",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "77472fbe731c1b8f4bfc2723f3b65415",
         "registCapi": "21550.0",
@@ -96,9 +84,7 @@
     },
     {
       "id": "24305985",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0046",
         "registCapi": "5000.0",
@@ -112,9 +98,7 @@
     },
     {
       "id": "9036981",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "29328112375d07205ab125dcb575d59b",
         "registCapi": "1000.0",
@@ -128,9 +112,7 @@
     },
     {
       "id": "29647236",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0059",
         "registCapi": "10000.0",
@@ -144,9 +126,7 @@
     },
     {
       "id": "101438025",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0116",
         "role": "监事",
@@ -158,9 +138,7 @@
     },
     {
       "id": "34635357",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0068",
         "registCapi": "185000.0",
@@ -174,9 +152,7 @@
     },
     {
       "id": "51919691",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0096",
         "registCapi": "658402.2574",
@@ -190,9 +166,7 @@
     },
     {
       "id": "46725791",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0087",
         "registCapi": "83000.0",
@@ -206,9 +180,7 @@
     },
     {
       "id": "53463922",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0099",
         "registCapi": "43757.56",
@@ -222,9 +194,7 @@
     },
     {
       "id": "6733881",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0012",
         "registCapi": "0.0",
@@ -238,9 +208,7 @@
     },
     {
       "id": "53490513",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0100",
         "registCapi": "50.0",
@@ -254,9 +222,7 @@
     },
     {
       "id": "38097442",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0071",
         "registCapi": "3000.0",
@@ -270,9 +236,7 @@
     },
     {
       "id": "75919592",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0111",
         "role": "自然人股东",
@@ -284,9 +248,7 @@
     },
     {
       "id": "25203196",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0048",
         "registCapi": "1000.0",
@@ -300,9 +262,7 @@
     },
     {
       "id": "2791598",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0004",
         "registCapi": "6926.0",
@@ -316,9 +276,7 @@
     },
     {
       "id": "91901431",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0114",
         "role": "监事",
@@ -330,9 +288,7 @@
     },
     {
       "id": "29855061",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0060",
         "registCapi": "250000.0",
@@ -346,9 +302,7 @@
     },
     {
       "id": "20782511",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "5e965bd7f9fc0560d474efed6710bcff",
         "registCapi": "1000.0",
@@ -362,9 +316,7 @@
     },
     {
       "id": "16538725",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0029",
         "registCapi": "2326.9958",
@@ -378,9 +330,7 @@
     },
     {
       "id": "14791807",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "438f6b1882f44c8aa2adb2887229456f",
         "registCapi": "10000.0",
@@ -394,9 +344,7 @@
     },
     {
       "id": "52763524",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0097",
         "registCapi": "200.0",
@@ -410,9 +358,7 @@
     },
     {
       "id": "46600811",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0086",
         "registCapi": "0.0",
@@ -426,9 +372,7 @@
     },
     {
       "id": "16855468",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0030",
         "registCapi": "199.0",
@@ -442,9 +386,7 @@
     },
     {
       "id": "16046148",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0027",
         "registCapi": "0.0",
@@ -458,9 +400,7 @@
     },
     {
       "id": "38263543",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0072",
         "registCapi": "0.0",
@@ -474,9 +414,7 @@
     },
     {
       "id": "23152047",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0042",
         "registCapi": "19804.8",
@@ -490,9 +428,7 @@
     },
     {
       "id": "50182662",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0092",
         "registCapi": "534.4822",
@@ -506,9 +442,7 @@
     },
     {
       "id": "23283100",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0043",
         "registCapi": "36000.0",
@@ -522,9 +456,7 @@
     },
     {
       "id": "101447427",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0117",
         "role": "董事",
@@ -536,9 +468,7 @@
     },
     {
       "id": "37115711",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0070",
         "registCapi": "5000.0",
@@ -552,9 +482,7 @@
     },
     {
       "id": "51815941",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0095",
         "registCapi": "5000.0",
@@ -568,9 +496,7 @@
     },
     {
       "id": "27724978",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0055",
         "registCapi": "705.88",
@@ -584,9 +510,7 @@
     },
     {
       "id": "40184690",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0075",
         "registCapi": "44000.0",
@@ -600,9 +524,7 @@
     },
     {
       "id": "46326745",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0084",
         "registCapi": "30000.0",
@@ -616,9 +538,7 @@
     },
     {
       "id": "38282082",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0073",
         "registCapi": "100.0",
@@ -632,9 +552,7 @@
     },
     {
       "id": "111915921",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0122",
         "role": "",
@@ -646,9 +564,7 @@
     },
     {
       "id": "31908059",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0065",
         "registCapi": "20000.0",
@@ -662,9 +578,7 @@
     },
     {
       "id": "44405748",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0082",
         "registCapi": "1263.1579",
@@ -678,9 +592,7 @@
     },
     {
       "id": "9323996",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0016",
         "registCapi": "560.0",
@@ -694,9 +606,7 @@
     },
     {
       "id": "41455407",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0079",
         "registCapi": "10.0",
@@ -710,9 +620,7 @@
     },
     {
       "id": "21304349",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0039",
         "registCapi": "10.0",
@@ -726,9 +634,7 @@
     },
     {
       "id": "22644739",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0041",
         "registCapi": "200.0",
@@ -742,9 +648,7 @@
     },
     {
       "id": "29315299",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0058",
         "registCapi": "10000.0",
@@ -758,9 +662,7 @@
     },
     {
       "id": "5735688",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0009",
         "registCapi": "6000.0",
@@ -774,9 +676,7 @@
     },
     {
       "id": "1471865",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "06c739fdd7af2d3a52139a939196165f",
         "registCapi": "50.0",
@@ -790,9 +690,7 @@
     },
     {
       "id": "5975335",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0010",
         "registCapi": "207100.1956",
@@ -806,9 +704,7 @@
     },
     {
       "id": "10267921",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "2ed06d06417125305330740513a5fb63",
         "registCapi": "0.0",
@@ -822,9 +718,7 @@
     },
     {
       "id": "30895194",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0063",
         "registCapi": "1000.0",
@@ -838,9 +732,7 @@
     },
     {
       "id": "67996035",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0107",
         "role": "董事",
@@ -852,9 +744,7 @@
     },
     {
       "id": "34245508",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0067",
         "registCapi": "275799.2863",
@@ -868,9 +758,7 @@
     },
     {
       "id": "16406890",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0028",
         "registCapi": "45000.0",
@@ -884,9 +772,7 @@
     },
     {
       "id": "111874871",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0121",
         "role": "董事",
@@ -898,9 +784,7 @@
     },
     {
       "id": "49476460",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0091",
         "registCapi": "0.0",
@@ -914,9 +798,7 @@
     },
     {
       "id": "12192027",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0020",
         "registCapi": "5527.0",
@@ -930,9 +812,7 @@
     },
     {
       "id": "55651061",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0102",
         "registCapi": "10000.0",
@@ -946,9 +826,7 @@
     },
     {
       "id": "24977585",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0047",
         "registCapi": "153.8462",
@@ -962,9 +840,7 @@
     },
     {
       "id": "46583563",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0085",
         "registCapi": "5000.0",
@@ -978,9 +854,7 @@
     },
     {
       "id": "16970965",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0031",
         "registCapi": "1000.0",
@@ -994,9 +868,7 @@
     },
     {
       "id": "19487944",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0035",
         "registCapi": "2320.0",
@@ -1010,9 +882,7 @@
     },
     {
       "id": "11373896",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0019",
         "registCapi": "200.0",
@@ -1026,9 +896,7 @@
     },
     {
       "id": "9995634",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0018",
         "registCapi": "774.0097",
@@ -1042,9 +910,7 @@
     },
     {
       "id": "27247732",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "7b88b2641796b82c215433a1693354b1",
         "registCapi": "1000.0",
@@ -1058,9 +924,7 @@
     },
     {
       "id": "61422172",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0103",
         "role": "",
@@ -1072,9 +936,7 @@
     },
     {
       "id": "67584510",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0106",
         "role": "董事",
@@ -1086,9 +948,7 @@
     },
     {
       "id": "14028076",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0024",
         "registCapi": "1000.0",
@@ -1102,9 +962,7 @@
     },
     {
       "id": "105738161",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0120",
         "role": "",
@@ -1116,9 +974,7 @@
     },
     {
       "id": "7222672",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0013",
         "registCapi": "10000.0",
@@ -1132,9 +988,7 @@
     },
     {
       "id": "17108742",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "4df48f20fd5c568ec641748320400fcf",
         "registCapi": "200.0",
@@ -1148,9 +1002,7 @@
     },
     {
       "id": "40800362",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0077",
         "registCapi": "2592.0",
@@ -1164,9 +1016,7 @@
     },
     {
       "id": "6521447",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0011",
         "registCapi": "1000.0",
@@ -1180,9 +1030,7 @@
     },
     {
       "id": "35153938",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0069",
         "registCapi": "375.0",
@@ -1196,9 +1044,7 @@
     },
     {
       "id": "4102707",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0007",
         "registCapi": "20000.0",
@@ -1212,9 +1058,7 @@
     },
     {
       "id": "102935605",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0119",
         "role": "自然人股东",
@@ -1226,9 +1070,7 @@
     },
     {
       "id": "3348004",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0005",
         "registCapi": "2000.0",
@@ -1242,9 +1084,7 @@
     },
     {
       "id": "50714910",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "e558d7a7bf37fc3b8ccfcd7e7a85b7cc",
         "registCapi": "42000.0",
@@ -1258,9 +1098,7 @@
     },
     {
       "id": "15061755",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0025",
         "registCapi": "10000.0",
@@ -1274,9 +1112,7 @@
     },
     {
       "id": "87147287",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0113",
         "role": "自然人股东",
@@ -1288,9 +1124,7 @@
     },
     {
       "id": "9687715",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0017",
         "registCapi": "8000.0",
@@ -1304,9 +1138,7 @@
     },
     {
       "id": "18981652",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0034",
         "registCapi": "0.0",
@@ -1320,9 +1152,7 @@
     },
     {
       "id": "33447877",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0066",
         "registCapi": "6000.0",
@@ -1336,9 +1166,7 @@
     },
     {
       "id": "53320045",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0098",
         "registCapi": "2700.0",
@@ -1352,9 +1180,7 @@
     },
     {
       "id": "24156979",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0045",
         "registCapi": "100.0",
@@ -1368,9 +1194,7 @@
     },
     {
       "id": "26106824",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0050",
         "registCapi": "30000.0",
@@ -1384,9 +1208,7 @@
     },
     {
       "id": "138878490",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0128",
         "role": "自然人股东",
@@ -1398,9 +1220,7 @@
     },
     {
       "id": "17036134",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0032",
         "registCapi": "38000.0",
@@ -1414,9 +1234,7 @@
     },
     {
       "id": "48322698",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "da88ade11ea1a161cf31cb82ec7730f1",
         "registCapi": "300.0",
@@ -1430,9 +1248,7 @@
     },
     {
       "id": "93817",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0000",
         "registCapi": "200000.0",
@@ -1446,9 +1262,7 @@
     },
     {
       "id": "56072494",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "fd8c28225e351828515b5eed6ed4384d",
         "registCapi": "222.2222",
@@ -1462,9 +1276,7 @@
     },
     {
       "id": "27204378",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0054",
         "registCapi": "38.5154",
@@ -1478,9 +1290,7 @@
     },
     {
       "id": "3777214",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0006",
         "registCapi": "200.0",
@@ -1494,9 +1304,7 @@
     },
     {
       "id": "8013552",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0014",
         "registCapi": "1500.0",
@@ -1510,9 +1318,7 @@
     },
     {
       "id": "136799912",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0127",
         "role": "自然人股东",
@@ -1524,9 +1330,7 @@
     },
     {
       "id": "26623797",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0052",
         "registCapi": "1135.9266",
@@ -1540,9 +1344,7 @@
     },
     {
       "id": "34634936",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "9ccd82113ca975c74dc6539c238d1256",
         "registCapi": "392.16",
@@ -1556,9 +1358,7 @@
     },
     {
       "id": "53341575",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "f12d1a87544d51aa88cd6bb8d1f1ffa8",
         "registCapi": "1200.0",
@@ -1572,9 +1372,7 @@
     },
     {
       "id": "38416637",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "add69f81b86b006897fa3d6d90e97fed",
         "registCapi": "1000.0",
@@ -1588,9 +1386,7 @@
     },
     {
       "id": "13397627",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0021",
         "registCapi": "50.0",
@@ -1604,9 +1400,7 @@
     },
     {
       "id": "42135608",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0080",
         "registCapi": "5000.0",
@@ -1620,9 +1414,7 @@
     },
     {
       "id": "5154548",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0008",
         "registCapi": "28800.0",
@@ -1636,9 +1428,7 @@
     },
     {
       "id": "61639012",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0104",
         "role": "董事",
@@ -1650,9 +1440,7 @@
     },
     {
       "id": "50184243",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0093",
         "registCapi": "2000.0",
@@ -1666,9 +1454,7 @@
     },
     {
       "id": "28398434",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0057",
         "registCapi": "13000.0",
@@ -1682,9 +1468,7 @@
     },
     {
       "id": "125892953",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0124",
         "role": "董事",
@@ -1696,9 +1480,7 @@
     },
     {
       "id": "20593632",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0037",
         "registCapi": "30000.0",
@@ -1712,9 +1494,7 @@
     },
     {
       "id": "42426456",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0081",
         "registCapi": "8000.0",
@@ -1728,9 +1508,7 @@
     },
     {
       "id": "121865635",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0123",
         "role": "",
@@ -1742,9 +1520,7 @@
     },
     {
       "id": "31199026",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0064",
         "registCapi": "800.0",
@@ -1758,9 +1534,7 @@
     },
     {
       "id": "30613281",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0061",
         "registCapi": "1000.0",
@@ -1774,9 +1548,7 @@
     },
     {
       "id": "84318195",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0112",
         "role": "自然人股东",
@@ -1788,9 +1560,7 @@
     },
     {
       "id": "25785999",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0049",
         "registCapi": "0.0",
@@ -1804,9 +1574,7 @@
     },
     {
       "id": "67299081",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0105",
         "role": "执行董事",
@@ -1818,9 +1586,7 @@
     },
     {
       "id": "70806315",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0108",
         "role": "自然人股东",
@@ -1832,9 +1598,7 @@
     },
     {
       "id": "30837440",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0062",
         "registCapi": "120000.0",
@@ -1848,9 +1612,7 @@
     },
     {
       "id": "51529782",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0094",
         "registCapi": "34596.0",
@@ -1864,9 +1626,7 @@
     },
     {
       "id": "17444396",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0033",
         "registCapi": "25.0",
@@ -1880,9 +1640,7 @@
     },
     {
       "id": "923433",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0003",
         "registCapi": "1000.0",
@@ -1896,9 +1654,7 @@
     },
     {
       "id": "74635102",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0110",
         "role": "",
@@ -1910,9 +1666,7 @@
     },
     {
       "id": "28158619",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0056",
         "registCapi": "3000.0",
@@ -1926,9 +1680,7 @@
     },
     {
       "id": "131421411",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0125",
         "role": "",
@@ -1940,9 +1692,7 @@
     },
     {
       "id": "41158945",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0078",
         "registCapi": "2750.5817",
@@ -1956,9 +1706,7 @@
     },
     {
       "id": "33273517",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "96a96880169f224489579622628155dc",
         "registCapi": "5000.0",
@@ -1972,9 +1720,7 @@
     },
     {
       "id": "15763366",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0026",
         "registCapi": "200000.0",
@@ -1988,9 +1734,7 @@
     },
     {
       "id": "653142",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0001",
         "registCapi": "100000.0",
@@ -2004,9 +1748,7 @@
     },
     {
       "id": "40381699",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0076",
         "registCapi": "63248.7764",
@@ -2020,9 +1762,7 @@
     },
     {
       "id": "133629071",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0126",
         "role": "自然人股东",
@@ -2034,9 +1774,7 @@
     },
     {
       "id": "36732337",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "a63fcd4a4ae1ff0610a1991a821621ec",
         "registCapi": "100.0",
@@ -2050,9 +1788,7 @@
     },
     {
       "id": "23762665",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0044",
         "registCapi": "692.8",
@@ -2066,9 +1802,7 @@
     },
     {
       "id": "776066",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0002",
         "registCapi": "5000.0",
@@ -2082,9 +1816,7 @@
     },
     {
       "id": "20996814",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0038",
         "registCapi": "100.0",
@@ -2098,9 +1830,7 @@
     },
     {
       "id": "26297887",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0051",
         "registCapi": "1367.6846",
@@ -2114,9 +1844,7 @@
     },
     {
       "id": "54745292",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0101",
         "registCapi": "1650.0",
@@ -2130,9 +1858,7 @@
     },
     {
       "id": "19945122",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0036",
         "registCapi": "10.0",
@@ -2146,9 +1872,7 @@
     },
     {
       "id": "13479788",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0022",
         "registCapi": "231363.0",
@@ -2162,9 +1886,7 @@
     },
     {
       "id": "48612687",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0089",
         "registCapi": "100000.0",
@@ -2178,9 +1900,7 @@
     },
     {
       "id": "49009990",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0090",
         "registCapi": "85400.0",
@@ -2194,9 +1914,7 @@
     },
     {
       "id": "47701368",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0088",
         "registCapi": "66000.0",
@@ -2210,9 +1928,7 @@
     },
     {
       "id": "9296707",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0015",
         "registCapi": "931250.6158",
@@ -2226,9 +1942,7 @@
     },
     {
       "id": "95397448",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0115",
         "role": "副董事长",
@@ -2240,9 +1954,7 @@
     },
     {
       "id": "101641703",
-      "labels": [
-        "Person"
-      ],
+      "labels": ["Person"],
       "properties": {
         "keyNo": "xiaomi-node-0118",
         "role": "自然人股东",
@@ -2254,9 +1966,7 @@
     },
     {
       "id": "21768893",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0040",
         "registCapi": "67650.0",
@@ -2270,9 +1980,7 @@
     },
     {
       "id": "26627684",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0053",
         "registCapi": "500000.0",
@@ -2286,9 +1994,7 @@
     },
     {
       "id": "38315442",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "xiaomi-node-0074",
         "registCapi": "100.0",
@@ -2302,9 +2008,7 @@
     },
     {
       "id": "30954022",
-      "labels": [
-        "Company"
-      ],
+      "labels": ["Company"],
       "properties": {
         "keyNo": "8c3516cd93679b88af8eb26e8ec8e86b",
         "registCapi": "1000.0",
