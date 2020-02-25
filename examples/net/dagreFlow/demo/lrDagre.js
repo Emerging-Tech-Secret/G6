@@ -179,12 +179,8 @@ const graph = new G6.Graph({
     type: 'dagre',
     rankdir: 'LR',
     align: 'DL',
-    nodesepFunc: () => {
-      return 1;
-    },
-    ranksepFunc: () => {
-      return 1;
-    },
+    nodesepFunc: () => 1,
+    ranksepFunc: () => 1,
   },
   defaultNode: {
     size: [30, 20],
