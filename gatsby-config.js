@@ -212,5 +212,9 @@ module.exports = {
         },
       },
     ],
+    docsearchOptions: {
+      apiKey: '***REMOVED***',
+      indexName: 'antv_g6',
+    },
   },
 };
