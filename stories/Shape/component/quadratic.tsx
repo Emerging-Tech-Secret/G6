@@ -9,14 +9,14 @@ const data = {
     {
       id: '1',
       name: 'name1',
-      x: 110,
+      x: 100,
       y: 110,
     },
     {
       id: '2',
       name: 'name2',
       x: 400,
-      y: 210,
+      y: 110,
     },
     {
       id: '3',
@@ -29,6 +29,9 @@ const data = {
     {
       source: '1',
       target: '2',
+      type: 'quadratic',
+      curveOffset: -150,
+      curvePosition: 0.5
     },
     {
       source: '1',
