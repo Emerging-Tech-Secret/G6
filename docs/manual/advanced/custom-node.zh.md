@@ -1,6 +1,6 @@
 ---
 title: 自定义节点
-order: 2
+order: 1
 ---
 
 G6 提供了一系列[内置节点](/zh/docs/manual/middle/elements/nodes/defaultNode)，包括 [circle](/zh/docs/manual/middle/elements/nodes/circle)、[rect](/zh/docs/manual/middle/elements/nodes/rect)、[diamond](/zh/docs/manual/middle/elements/nodes/diamond)、[triangle](/zh/docs/manual/middle/elements/nodes/triangle)、[star](/zh/docs/manual/middle/elements/nodes/star)、[image](/zh/docs/manual/middle/elements/nodes/image)、[modelRect](/zh/docs/manual/middle/elements/nodes/modelRect)。若内置节点无法满足需求，用户还可以通过 `G6.registerNode('nodeName', options)` 进行自定义节点，方便用户开发更加定制化的节点，包括含有复杂图形的节点、复杂交互的节点、带有动画的节点等。
@@ -34,7 +34,7 @@ G6.registerNode(
      * 绘制节点，包含文本
      * @param  {Object} cfg 节点的配置项
      * @param  {G.Group} group 节点的容器
-     * @return {G.Shape} 绘制的图形，通过 node.get('keyShape') 可以获取到
+     * @return {G.Shape} 返回一个绘制的图形作为 keyShape，通过 node.get('keyShape') 可以获取到。关于 keyShape 可参考文档 核心概念-节点/边/Combo-图形 Shape 与 keyShape
      */
     draw(cfg, group) {},
     /**
@@ -74,7 +74,7 @@ G6.registerNode(
   },
   // 继承内置节点类型的名字，例如基类 'single-node'，或 'circle', 'rect' 等
   // 当不指定该参数则代表不继承任何内置节点类型
-  extendNodeName, 
+  extendedNodeName, 
 );
 ```
 
@@ -83,7 +83,7 @@ G6.registerNode(
 - 如果不从任何现有的节点扩展新节点时，`draw` 方法是必须的；
 - 节点内部所有图形**使用相对于节点自身的坐标系**，即 `(0, 0)` 是该节点的中心。而节点的坐标是相对于画布的，由该节点 group 上的矩阵控制，自定义节点中不需要用户感知。若在自定义节点内增加 `rect` 图形，要注意让它的 x 与 y 各减去其长与宽的一半。详见例子 [从无到有定义节点](#1-从无到有定义节点)；
 - `update` 方法可以不定义：
-  - 当 `update` 未定义：若指定了 `registerNode` 的第三个参数 `extendNodeName`（即代表继承指定的内置节点类型），则节点更新时将执行被继承的内置节点类型的 `update` 逻辑；若未指定 `registerNode` 的第三个参数，则节点更新时会执行 `draw` 方法，所有图形清除重绘；
+  - 当 `update` 未定义：若指定了 `registerNode` 的第三个参数 `extendedNodeName`（即代表继承指定的内置节点类型），则节点更新时将执行被继承的内置节点类型的 `update` 逻辑；若未指定 `registerNode` 的第三个参数，则节点更新时会执行 `draw` 方法，所有图形清除重绘；
   - 当定义了 `update` 方法，则不论是否指定 `registerNode` 的第三个参数，在节点更新时都会执行复写的 `update` 函数逻辑。
 - `afterDraw`，`afterUpdate` 方法一般用于扩展已有的节点，例如：在矩形节点上附加图片，圆节点增加动画等；
 - `setState` 方法一般也不需要复写，有全局的样式可以替换；
