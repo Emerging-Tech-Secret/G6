@@ -20,9 +20,10 @@ order: 8
 | parentId | string | false | 'comboB' | 该 Combo 的父 Combo 的 ID |
 | padding | Number / Number[] | false | 10 或 [ 10, 20, 10, 20 ] | 该 Combo 内边距 |
 | label | string | false | 'combo A' | 该 Combo 的文本标签 |
-| style | Object | false | 与节点样式配置相同，见 | 该 Combo 的样式配置项 |
-| labelCfg | Object | false | 与节点的文本标签样式配置相同，见 | 该 Combo 的文本标签样式配置项 |
+| style | Object | false |  | 该 Combo 的样式配置项，详见[内置 Combo 配置文档](/zh/docs/manual/middle/elements/combos/defaultCombo#样式属性-style)及各类型 Combo 的文档 |
+| labelCfg | Object | false |  | 该 Combo 的文本标签样式配置项，详见[内置 Combo 配置文档](/zh/docs/manual/middle/elements/combos/defaultCombo#标签文本-label-及其配置-labelcfg)及各类型 Combo 的文档 |
 
+`combos` 数组中一个数据项的示例：
 ```javascript
 {
   id: 'comboA',
@@ -70,7 +71,7 @@ order: 8
 }
 ```
 
-### 如何渲染 combo
+### 渲染 Combo
 
 当 nodes 中存在 `comboId` 属性字段时，在渲染过程中，G6 就会自动去渲染分组。当存在 combos 属性时，G6 就会判断各分组之间的层级关系，并渲染出嵌套的分组。但当没有使用任何布局的时候，需要在 nodes 中指定各个节点的坐标信息，即节点的 `x` 和 `y` 属性值。
 
@@ -79,50 +80,50 @@ const data = {
   nodes: [
     {
       id: 'node6',
-      comboId: 'combo3',
+      comboId: 'comboC',
       label: 'rect',
       x: 100,
       y: 300,
     },
     {
       id: 'node1',
-      label: 'fck',
-      comboId: 'combo1',
+      label: 'node1',
+      comboId: 'comboS',
       x: 100,
       y: 100,
     },
     {
       id: 'node9',
-      label: 'nocombo1',
-      comboId: 'p1',
+      label: 'node9',
+      comboId: 'comboB',
       x: 300,
       y: 210,
     },
     {
       id: 'node2',
       label: 'node2',
-      comboId: 'combo1',
+      comboId: 'comboA',
       x: 150,
       y: 200,
     },
     {
       id: 'node3',
       label: 'node3',
-      comboId: 'combo2',
+      comboId: 'comboB',
       x: 300,
       y: 100,
     },
     {
       id: 'node7',
-      comboId: 'p1',
-      label: 'node7-p1',
+      comboId: 'comboB',
+      label: 'node7',
       x: 200,
       y: 200,
     },
     {
       id: 'node10',
-      label: 'nocombo',
-      comboId: 'p2',
+      label: 'node10',
+      comboId: 'comboC',
       x: 300,
       y: 210,
     },
@@ -167,50 +168,54 @@ const graph = new G6.Graph({
   modes: {
     default: ['drag-canvas'],
   },
-  defaultNode: {
-    type: 'circleNode',
-  },
-  defaultEdge: {
-    color: '#bae7ff',
-  },
 });
 
 graph.data(data);
 graph.render();
 ```
 
-渲染的效果如下图所示：<br /><img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*iftmRrdqR7cAAAAAAAAAAABkARQnAQ' width=400 alt='img'/><br />此时，不能对分组中的节点及分组进行任何操作，接下来，我们介绍可以对分组进行的各种操作。
+渲染的效果如下图所示：
+<br /><img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*ltsuTbIkG48AAAAAAAAAAABkARQnAQ' width=400 alt='img'/>
 
-### 操作分组
+上面例子演示了最简单的默认 [Circle Combo](/zh/docs/manual/middle/elements/combos/circle)，G6 还内置了 [Rect Combo](/zh/docs/manual/middle/elements/combos/rect)。可在各自文档中查看如何配置样式。如果这两种类型的 Combo 还不能满足要求，可以使用 [自定义 Combo](/zh/docs/manual/advanced/custom-combo) 机制。
 
-只是简单地将分组渲染出来，并没有多大的实用价值，只有支持一系列的交互操作后，才能最大程度地体现分组的价值。
+<br />此时，不能对分组中的节点及 Combo 进行任何操作，接下来，我们介绍可以对 Combo 进行的各种操作。
 
-在 G6 中，我们内置了 `drag-combo`、`collapse-expand-combo` 及   `drag-node-with-combo`  三个 [Behavior](/zh/docs/manual/middle/states/defaultBehavior)，共支持以下的交互行为：
+### Combo 交互
 
-- 拖动分组；
-- 通过拖拽，动态改变分组中的节点数量及分组大小；
-- 将一个分组从父分组中拖拽出来，并取消分组直接的关联关系，动态改变父分组的大小；
-- 双击分组，收起和展开分组：
-  - 当收起分组后，与分组节点中的连线会自动连到分组上；
-  - 展开分组后，恢复之前的连接和位置。
-- 拖动节点，所在的分组高亮，当拖到其他分组时，其他分组高亮；
-- [暂不支持] ~~将分组拖入到另外个分组，并改变分组层级的所属关系~~。
+只是简单地将 Combo 渲染出来，并没有多大的实用价值，只有支持一系列的交互操作后，才能最大程度地体现 Combo 的价值。
+
+在 G6 中，我们内置了 `drag-combo`、`collapse-expand-combo`、`drag-node` 两个 [Behavior](/zh/docs/manual/middle/states/defaultBehavior)，共支持以下的交互行为：
+
+- 拖动 Combo；
+- 通过拖拽，动态改变 Combo 中的节点数量及 Combo 大小；
+- 将一个 Combo 从父 Combo 中拖拽出来，并取消 Combo 直接的关联关系，动态改变父 Combo 的大小；
+- 双击 Combo，收起和展开 Combo：
+  - 当收起 Combo 后，与 Combo 节点中的连线会自动连到 Combo 上；
+  - 展开 Combo 后，恢复之前的连接和位置。
+- 拖动节点，所在的 Combo 高亮，当拖到其他 Combo 时，其他 Combo 高亮；
+- 将 Combo 拖入到另外个 Combo ，并改变 Combo 层级的所属关系。
 
 #### drag-combo
 
-`drag-combo` Behavior，支持拖动分组，拖动分组过程中，会动态改变分组中节点和边的位置，在拖拽完成以后，保持分组和节点的相对位置不变。
+`drag-combo` Behavior，支持拖动 Combo ，拖动 Combo 过程中，会动态改变 Combo 中节点和边的位置，在拖拽完成以后，保持 Combo 和节点的相对位置不变。还可以通过拖拽改变 Combo 的从属关系。
+
+<img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*0Bj-Toa2B9YAAAAAAAAAAABkARQnAQ' width=400 alt='img'/>
 
 #### collapse-expand-combo
 
-`collapse-expand-combo` Behavior，支持双击分组收起和展开分组，收起分组以后，隐藏分组中的所有节点，外部节点和分组中节点有连线的情况下，所有连接会连接到分组上面。
+`collapse-expand-combo` Behavior，支持双击 Combo 收起和展开 Combo ，收起 Combo 以后，隐藏 Combo 中的所有节点，外部节点和 Combo 中节点有连线的情况下，所有连接会连接到 Combo 上面。
 
-优化目前只支持双击交互，正式发布时，会支持用户自定义交互方式，来实现分组的收起和展开。
+<img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*X0_PSYizJ4AAAAAAAAAAAABkARQnAQ' width=400 alt='img'/>
 
-#### drag-node-with-combo
 
-`drag-node-with-combo` Behavior  和 `drag-node`  类似，但该 Behavior 仅用于用 combo 时 node 的拖拽。拖拽 node 过程中，会动态改变 node 所在的分组。
+#### drag-node
 
-优化目前暂不支持将多个节点拖出拖入到分组中。
+拖拽节点过程中，动态改变节点与父 Combo 的从属关系。
+
+<img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*E8MCQr5OywgAAAAAAAAAAABkARQnAQ' width=400 alt='img'/>
+
+通过下面代码在实例化图时将三个 behavior 配置到图上即可使用上述交互：
 
 ```javascript
 const graph = new G6.Graph({
@@ -218,20 +223,10 @@ const graph = new G6.Graph({
   width: 800,
   height: 600,
   modes: {
-    default: ['drag-combo', 'collapse-expand-combo', 'drag- node-with-combo'],
-  },
-  defaultNode: {
-    type: 'circleNode',
-  },
-  defaultEdge: {
-    color: '#bae7ff',
-  },
+    default: ['drag-combo', 'collapse-expand-combo', 'drag-node'],
+  }
 });
 ```
-
-将这三个内置提供的 Behavior 加入到 `modes` 中以后的效果如下图所示。
-
-<img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*VsMbRqOJe2sAAAAAAAAAAABkARQnAQ' width=400 alt='img'/>
 
 ### 适用场景
 
