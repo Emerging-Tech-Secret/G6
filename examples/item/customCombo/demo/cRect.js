@@ -81,15 +81,17 @@ G6.registerCombo('cRect', {
   }
 }, 'rect');
 
+
 const data = {
   nodes: [
     { id: 'node1', x: 250, y: 200, comboId: 'combo1' },
-    { id: 'node2', x: 300, y: 200, comboId: 'combo1' }
+    { id: 'node2', x: 300, y: 200, comboId: 'combo1' },
+    { id: 'node3', x: 100, y: 200, comboId: 'combo3' }
   ],
   combos: [
     { id: 'combo1', label: 'Combo 1', parentId: 'combo2' },
     { id: 'combo2', label: 'Combo 2' },
-    { id: 'combo3', label: 'Combo 3' },
+    { id: 'combo3', label: 'Combo 3', collapsed: true },
   ]
 };
 
@@ -97,7 +99,7 @@ const descriptionDiv = document.createElement('div');
 descriptionDiv.innerHTML =
   'Click the right marker to collapse/expand the combo.';
 const graphDiv = document.getElementById('container');
-graphDiv.appendChild(descriptionDiv)
+graphDiv.appendChild(descriptionDiv);
 
 const width = document.getElementById('container').scrollWidth;
 const height = (document.getElementById('container').scrollHeight || 500) - 20;
@@ -105,6 +107,8 @@ const graph = new G6.Graph({
   container: 'container',
   width,
   height,
+  // Set groupByTypes to false to get rendering result with reasonable visual zIndex for combos
+  groupByTypes: false,
   // Configure the combos globally
   defaultCombo: {
     // The type of the combos. You can also assign type in the data of combos
