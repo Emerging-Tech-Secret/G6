@@ -101,7 +101,7 @@ Menu 用于配置节点上的右键菜单。
 | 名称 | 类型 | 默认值 | 描述 |
 | --- | --- | --- | --- |
 | className | string | null | menu 容器的 class 类名 |
-| getContent | (graph?: IGraph) => HTMLDivElement / string | <img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*z9iXQq_kcrYAAAAAAAAAAABkARQnAQ' width=60 alt='img'/> | 菜单项内容，支持 DOM 元素或字符串 |
+| getContent | (graph?: IGraph) => HTMLDivElement / string | <img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*OtOkS4g-vrkAAAAAAAAAAABkARQnAQ' width=60 alt='img'/> | 菜单项内容，支持 DOM 元素或字符串 |
 | handleMenuClick | (target: HTMLElement, item: Item) => void | undefined | 点击菜单项的回调函数 |
 
 ### 用法
@@ -182,11 +182,11 @@ ToolBar 集成了以下常见的操作：
 
 | 名称 | 类型 | 默认值 | 描述 |
 | --- | --- | --- | --- |
-| container | HTMLDivElement | null | null | ToolBar 容器，如果不设置，则默认使用 canvas 的 DOM 容器 |
+| container | HTMLDivElement | null | ToolBar 容器，如果不设置，则默认使用 canvas 的 DOM 容器 |
 | className | string | null | ToolBar 内容元素的 class 类名 |
-| getContent | (graph?: IGraph) => HTMLDivElement | string | <img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*z9iXQq_kcrYAAAAAAAAAAABkARQnAQ' width=60 alt='img'/> | ToolBar 内容，支持 DOM 元素或字符串 |
+| getContent | (graph?: IGraph) => HTMLDivElement | string | <img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*7QSRRJwAWxQAAAAAAAAAAABkARQnAQ' width=80 alt='img'/> | ToolBar 内容，支持 DOM 元素或字符串 |
 | handleClick | (code: string, graph: IGraph) => void | undefined | 点击 ToolBar 中每个图标的回调函数 |
-| position | Point | null | null | ToolBar 的位置坐标 |
+| position | Point | null | ToolBar 的位置坐标 |
 
 ### 用法
 
@@ -275,8 +275,8 @@ ToolTip 插件主要用于在节点和边上展示一些辅助信息，G6 4.0 �
 | 名称 | 类型 | 默认值 | 描述 |
 | --- | --- | --- | --- |
 | className | string | null | tooltip 容器的 class 类名 |
-| container | HTMLDivElement | null | null | Tooltip 容器，如果不设置，则默认使用 canvas 的 DOM 容器 |
-| getContent | (graph?: IGraph) => HTMLDivElement | string | <img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*z9iXQq_kcrYAAAAAAAAAAABkARQnAQ' width=60 alt='img'/> | Tooltip 内容，支持 DOM 元素或字符串 |
+| container | HTMLDivElement | null | Tooltip 容器，如果不设置，则默认使用 canvas 的 DOM 容器 |
+| getContent | (graph?: IGraph) => HTMLDivElement / string | <img src='https://gw.alipayobjects.com/mdn/rms_f8c6a0/afts/img/A*aPPuQquN5Q0AAAAAAAAAAABkARQnAQ' width=80 alt='img'/> | Tooltip 内容，支持 DOM 元素或字符串 |
 | offset | number | 6 | tooltip 的偏移值，作用于 x y 两个方向上 |
 
 ### 用法
