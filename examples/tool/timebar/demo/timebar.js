@@ -5,9 +5,9 @@ import insertCss from 'insert-css';
 // 推荐将样式添加到自己的样式文件中
 // 若拷贝官方代码，别忘了 npm install insert-css
 insertCss(`
-  #g6-component-timebar {
-    top: 540px;
-    left: 10px;
+  .g6-component-timebar {
+    top: 450px;
+    left: 100px;
   }
 `);
 
@@ -46,16 +46,14 @@ for (let i = 0; i < 100; i++) {
 }
 
 const timebar = new G6.TimeBar({
-  width: 600,
-  timebar: {
-    width: 550,
-    trend: {
-      data: timeBarData,
-      isArea: false,
-      smooth: true,
-    },
-    start: 0.4,
-    end: 0.5,
+  x: 0,
+  y: 0,
+  width: 500,
+  height: 150,
+  padding: 10,
+  type: 'trend',
+  trend: {
+    data: timeBarData
   },
 });
 
@@ -93,7 +91,7 @@ const onTick = () => {
 const graph = new G6.Graph({
   container: 'container',
   width,
-  height: height - 50,
+  height: height - 100,
   linkCenter: true,
   plugins: [timebar],
   layout: {
