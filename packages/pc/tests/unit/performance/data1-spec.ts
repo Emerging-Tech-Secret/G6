@@ -1,5 +1,6 @@
 import { Graph } from '../../../src';
 import { Event } from '@antv/g-canvas';
+import Stats from 'stats-js';
 
 /* nodes: 1589, edges: 2742, shapes: 5920 */
 
@@ -8,10 +9,6 @@ const TIMES = 10;
 const div = document.createElement('div');
 div.id = 'global-spec';
 document.body.appendChild(div);
-
-const fpsDiv = document.createElement('div');
-fpsDiv.id = 'fps-div';
-document.body.appendChild(fpsDiv);
 
 function createWheelEvent(canvas, delta, x, y) {
   const bbox = canvas.getBoundingClientRect();
@@ -52,26 +49,10 @@ describe('graph', () => {
     }
   });
 
-  let be = Date.now(), fps=0;
-  requestAnimationFrame(
-    function loop(){
-      let now = Date.now()
-      fps = Math.round(1000 / (now - be))
-      be = now
-      requestAnimationFrame(loop)
-      if (fps < 35){
-        fpsDiv.style.color = "red"
-        fpsDiv.innerHTML = fps 
-      } if (fps >= 35 && fps <= 41) {
-        fpsDiv.style.color = "deepskyblue"
-        fpsDiv.innerHTML = fps + " FPS"
-      } else {
-        fpsDiv.style.color = "black"
-        fpsDiv.innerHTML = fps + " FPS"
-      }
-      // kpFps.value = fps
-    }
-  )
+  const stats = new Stats();
+  stats.showPanel(0);
+  document.body.appendChild(stats.dom);
+
   
   it('first render', done => {
     fetch('https://gw.alipayobjects.com/os/basement_prod/da5a1b47-37d6-44d7-8d10-f3e046dabf82.json')
@@ -100,6 +81,21 @@ describe('graph', () => {
     }
     console.log(`ave time (${TIMES} times) for dragging canvas: `, duration / TIMES, 'ms')
     graph.fitCenter();
+
+    // fps monitor loops
+    // let count = 0;
+    // let currentPos = 150;
+    // function animate() {
+    //   stats.update();
+    //   graph.emit('dragstart', { clientX: currentPos, clientY: currentPos, target: graph.get('canvas') });
+    //   if (Math.round(count / 100) % 2) currentPos += 5;
+    //   else  currentPos -= 5;
+    //   graph.emit('drag', { clientX: currentPos, clientY: currentPos, target: graph.get('canvas') });
+    //   graph.emit('dragend', { clientX: currentPos, clientY: currentPos });
+    //   count ++;
+    //   requestAnimationFrame( animate );
+    // }
+    // requestAnimationFrame( animate );
     done()
   });
   it('global refresh: zoom', done => {
@@ -112,6 +108,21 @@ describe('graph', () => {
       duration += (performance.now() - begin);
     }
     console.log(`ave time (${TIMES} times) for zooming canvas: `, duration / TIMES, 'ms')
+
+
+    // fps monitor loops
+    // let count = 0;
+    // let currentPos = 150;
+    // function animate() {
+    //   stats.update();
+    //   let e = eIn;
+    //   if (Math.round(count / 100) % 2) e = eOut;
+    //   else  e = eIn;
+    //   graph.emit('wheel', e);
+    //   count ++;
+    //   requestAnimationFrame( animate );
+    // }
+    // requestAnimationFrame( animate );
     done()
   });
   it('local refresh: update one item', done => {
@@ -143,6 +154,27 @@ describe('graph', () => {
       duration += (performance.now() - begin);
     }
     console.log(`ave time (${TIMES} times) for updating one item: `, duration / TIMES, 'ms')
+
+
+    // // fps monitor loops
+    // graph.fitView();
+    // let count = 0;
+    // let currentPos = 150;
+    // function animate() {
+    //   stats.update();
+    //   let config;
+    //   const seed = Math.random() > 0.5
+    //   if (seed) config = {...nodeTargetConfig};
+    //   else config = {...edgeTargetConfig};
+    //   const item = seed ? 
+    //     graph.getNodes()[Math.floor(Math.random() * nodeNum)] :
+    //     graph.getEdges()[Math.floor(Math.random() * edgeNum)];
+    //   graph.updateItem(item, config);
+    //   count ++;
+    //   requestAnimationFrame( animate );
+    // }
+    // requestAnimationFrame( animate );
+
     done()
   });
   it('state refresh: setting and clear one item state', done => {
