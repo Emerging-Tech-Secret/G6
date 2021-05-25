@@ -152,6 +152,7 @@ describe('graph', () => {
       const item = i < TIMES / 2 ?
         graph.getNodes()[Math.floor(Math.random() * nodeNum)] :
         graph.getEdges()[Math.floor(Math.random() * edgeNum)];
+      if (!item) continue;
       const config = i < TIMES / 2 ? {...nodeTargetConfig} : {...edgeTargetConfig};
       begin = performance.now();
       graph.updateItem(item, config);
