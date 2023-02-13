@@ -56,9 +56,11 @@ export default defineConfig({
       [version]: 'https://g6.antv.antgroup.com',
       '3.2.x': 'https://g6-v3-2.antv.vision',
     },
-    docsearchOptions: {                                                 // 头部搜索框配置
+    docsearchOptions: {
+      versionV3: true,
+      appId: 'B46SY3F3DL',                                   // 头部搜索框配置
       apiKey: '***REMOVED***',
-      indexName: 'antv_g6',
+      indexName: 'g6-antv-antgroup',
     },
     navs: [
       {
