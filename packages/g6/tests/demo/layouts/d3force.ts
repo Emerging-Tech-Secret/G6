@@ -1,17 +1,17 @@
 import G6 from '../../../src/index';
-import { container, data, height, width } from '../../datasets/const';
+import { data } from '../../datasets/dataset1';
+import { TestCaseContext } from '../interface';
 
-export default () => {
+export default (context: TestCaseContext) => {
+  const { width, height } = context;
   return new G6.Graph({
-    container,
-    width,
-    height,
+    ...context,
     type: 'graph',
     data: JSON.parse(JSON.stringify(data)),
     layout: {
       type: 'd3force',
       animated: true,
-      center: [250, 250],
+      center: [width! / 2, height! / 2],
       preventOverlap: true,
       nodeSize: 20,
     },

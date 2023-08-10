@@ -2,7 +2,12 @@ import behaviors_activateRelations from './behaviors/activate-relations';
 import behaviors_brush_select from './behaviors/brush-select';
 import behaviors_click_select from './behaviors/click-select';
 import layouts_circular from './layouts/circular';
+import layouts_grid from './layouts/grid';
+import layouts_dagre from './layouts/dagre';
+import layouts_force from './layouts/force';
 import layouts_d3force from './layouts/d3force';
+import layouts_custom from './layouts/custom';
+import user_defined_canvas from './user-defined-canvas/circular';
 import layouts_fruchterman_wasm from './layouts/fruchterman-wasm';
 import layouts_forceatlas2_wasm from './layouts/forceatlas2-wasm';
 import layouts_force_wasm from './layouts/force-wasm';
@@ -26,11 +31,17 @@ import cubic_vertical_edge from './item/edge/cubic-vertical-edge';
 import fisheye from './plugins/fisheye';
 import tooltip from './demo/tooltip';
 import comboBasic from './combo/combo-basic';
+import animations_node_build_in from './animations/node-build-in';
 
 export {
   behaviors_activateRelations,
   layouts_circular,
+  layouts_grid,
+  layouts_dagre,
+  layouts_force,
   layouts_d3force,
+  layouts_custom,
+  user_defined_canvas,
   layouts_fruchterman_wasm,
   layouts_forceatlas2_wasm,
   layouts_force_wasm,
@@ -56,4 +67,5 @@ export {
   fisheye,
   tooltip,
   comboBasic,
+  animations_node_build_in,
 };
