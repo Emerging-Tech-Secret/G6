@@ -619,6 +619,7 @@ const graph = new G6.Graph({
     type: 'comboCombined',
     comboPadding: 2,
   },
+  autoFit: 'center',
   node: {
     keyShape: {
       r: 10,
@@ -646,8 +647,35 @@ const graph = new G6.Graph({
       },
     };
   },
+  combo: {
+    animates: {
+      buildIn: [
+        {
+          fields: ['opacity'],
+          duration: 500,
+          delay: 500 + Math.random() * 500,
+        },
+      ],
+      buildOut: [
+        {
+          fields: ['opacity'],
+          duration: 200,
+        },
+      ],
+      update: [
+        {
+          fields: ['lineWidth', 'r'],
+          shapeId: 'keyShape',
+        },
+        {
+          fields: ['opacity'],
+          shapeId: 'haloShape',
+        },
+      ],
+    },
+  },
   modes: {
-    default: ['drag-combo', 'drag-node', 'drag-canvas', 'zoom-canvas', 'click-select'],
+    default: ['drag-combo', 'click-select', 'drag-node', 'drag-canvas', 'zoom-canvas', 'collapse-expand-combo'],
   },
   data,
 });
