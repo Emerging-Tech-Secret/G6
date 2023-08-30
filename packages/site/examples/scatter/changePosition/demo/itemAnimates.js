@@ -44,7 +44,7 @@ const data = {
 const container = document.getElementById('container');
 const width = container.scrollWidth;
 const height = container.scrollHeight || 500;
-let graph = new G6.Graph({
+const graph = new G6.Graph({
   container: 'container',
   width,
   height,
