@@ -1,25 +1,55 @@
-import { Graph, Extensions, extend } from '@antv/g6';
+import G6 from '@antv/g6';
 
 const data = {
   nodes: [
     {
-      id: 'ellipse',
+      id: 'node1',
       data: {
         x: 250,
         y: 150,
-        type: 'ellipse-node',
-        keyShape: {
-          /**
-           * 水平半径，默认 30
-           * the horizontal radius of the ellipse, default is 30
-           */
-          // rx: 30,
-          /**
-           * 垂直半径，数字可选，默认 20
-           * the vertical radius of the ellipse, default is 20
-           */
-          // ry: 20,
-        },
+      },
+    },
+    {
+      id: 'ellipse-active',
+      data: {
+        x: 250,
+        y: 300,
+      },
+    },
+    {
+      id: 'ellipse-selected',
+      data: {
+        x: 250,
+        y: 450,
+      },
+    },
+
+    {
+      id: 'ellipse-highlight',
+      data: {
+        x: 400,
+        y: 150,
+      },
+    },
+    {
+      id: 'ellipse-inactive',
+      data: {
+        x: 400,
+        y: 300,
+      },
+    },
+    {
+      id: 'ellipse-badges',
+      data: {
+        x: 400,
+        y: 450,
+      },
+    },
+    {
+      id: 'ellipse-anchorShapes',
+      data: {
+        x: 550,
+        y: 150,
       },
     },
   ],
@@ -28,14 +58,7 @@ const data = {
 const container = document.getElementById('container');
 const width = container.scrollWidth;
 const height = container.scrollHeight || 500;
-
-const ExtGraph = extend(Graph, {
-  nodes: {
-    'ellipse-node': Extensions.EllipseNode,
-  },
-});
-
-const graph = new ExtGraph({
+const graph = new G6.Graph({
   container: 'container',
   width,
   height,
@@ -43,37 +66,78 @@ const graph = new ExtGraph({
     default: ['zoom-canvas', 'drag-canvas', 'drag-node', 'click-select'],
   },
   data,
-  node: {
-    labelShape: {
-      text: {
-        fields: ['id'],
-        formatter: (model) => model.id,
+  node: (model) => {
+    const { id, data } = model;
+    const config = {
+      id,
+      data: {
+        ...data,
+        type: 'ellipse-node',
+        labelShape: {
+          text: 'label',
+          position: 'bottom',
+        },
+        labelBackgroundShape: {},
+        iconShape: {
+          img: 'https://gw.alipayobjects.com/zos/basement_prod/012bcf4f-423b-4922-8c24-32a89f8c41ce.svg',
+        },
+        animates: {
+          update: [
+            {
+              fields: ['opacity'],
+              shapeId: 'haloShape',
+              states: ['selected', 'active'],
+            },
+            {
+              fields: ['lineWidth'],
+              shapeId: 'keyShape',
+              states: ['selected', 'active'],
+            },
+          ],
+        },
       },
-      position: 'bottom',
-    },
-    labelBackgroundShape: {
-      fill: 'red',
-    },
-    anchorShapes: [
-      {
-        position: [0, 0.5],
-        r: 2,
-        fill: 'red',
-      },
-    ],
-    iconShape: {
-      img: 'https://gw.alipayobjects.com/zos/basement_prod/012bcf4f-423b-4922-8c24-32a89f8c41ce.svg',
-      width: 20,
-      height: 20,
-    },
-    badgeShapes: [
-      {
-        text: '1',
-        position: 'rightTop',
-        color: 'blue',
-      },
-    ],
+    };
+    if (id.includes('badges')) {
+      config.data.badgeShapes = [
+        {
+          text: 'A',
+          position: 'rightTop',
+        },
+        {
+          text: 'Important',
+          position: 'right',
+        },
+        {
+          text: 'Notice',
+          position: 'rightBottom',
+        },
+      ];
+    }
+    if (id.includes('anchorShapes')) {
+      config.data.anchorShapes = [
+        {
+          position: [0, 0.5],
+        },
+        {
+          position: [0.5, 0],
+        },
+        {
+          position: [0.5, 1],
+        },
+        {
+          position: [1, 0.5],
+        },
+      ];
+    }
+    return config;
   },
+});
+
+graph.on('afterrender', (e) => {
+  graph.setItemState('ellipse-active', 'active', true);
+  graph.setItemState('ellipse-selected', 'selected', true);
+  graph.setItemState('ellipse-highlight', 'highlight', true);
+  graph.setItemState('ellipse-inactive', 'inactive', true);
 });
 
 if (typeof window !== 'undefined')
