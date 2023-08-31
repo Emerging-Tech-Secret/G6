@@ -11,8 +11,6 @@ const Graph = extend(BaseGraph, {
   },
 });
 
-// import { faker } from '@faker-js/faker';
-
 const container = document.getElementById('container') as HTMLElement;
 const width = container.scrollWidth;
 const height = (container.scrollHeight || 500) - 50;
@@ -87,7 +85,6 @@ GraphSchema.edges.forEach((item, index) => {
   const { edgeType, count, properties, sourceType, targetType } = item;
   const sources = nodeTypeMap.get(sourceType);
   const targets = nodeTypeMap.get(targetType);
-  console.log(sources, sourceType);
   Array.from({ length: count }).forEach((c, i) => {
     const id = `${edgeType}-${index}-${i}`;
     const edge = {
@@ -109,12 +106,11 @@ const data = {
   edges: [...edgeMap.values()],
 };
 
-console.log(data);
-
 const legend = {
   key: 'default-legend',
   type: 'legend',
-  size: 'fit-content',
+  size: [250, 'fit-content'],
+  background: '#ccc',
   node: {
     enable: true,
     padding: [20, 20],
