@@ -1,4 +1,5 @@
 import { Graph, Extensions, extend } from '@antv/g6';
+import Stats from 'stats.js';
 
 const ExtGraph = extend(Graph, {
   behaviors: {
@@ -12,22 +13,22 @@ descriptionDiv.innerHTML = `正在渲染大规模数据，请稍等……`;
 container.appendChild(descriptionDiv);
 const width = container.scrollWidth;
 const height = container.scrollHeight || 500;
+
 const graph = new ExtGraph({
   container: 'container',
   width,
   height,
-  renderer: 'canvas',
   transform: ['transform-v4-data'],
   modes: {
     default: [
       {
         type: 'zoom-canvas',
-        enableOptimize: true,
+        enableOptimize: false,
         optimizeZoom: 0.9,
       },
       {
         type: 'drag-canvas',
-        enableOptimize: true,
+        enableOptimize: false,
       },
       'drag-node',
       'brush-select',
@@ -61,3 +62,19 @@ if (typeof window !== 'undefined')
     if (!container || !container.scrollWidth || !container.scrollHeight) return;
     graph.setSize([container.scrollWidth, container.scrollHeight]);
   };
+
+// stats
+const stats = new Stats();
+stats.showPanel(0);
+const $stats = stats.dom;
+$stats.style.position = 'absolute';
+$stats.style.left = '0px';
+$stats.style.top = '0px';
+container.appendChild($stats);
+const update = () => {
+  if (stats) {
+    stats.update();
+  }
+  requestAnimationFrame(update);
+};
+update();
