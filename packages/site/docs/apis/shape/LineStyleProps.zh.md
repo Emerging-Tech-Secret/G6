@@ -50,7 +50,7 @@ title: LineStyleProps
 
 **是否必须**：false
 
-**说明**：在直线的起点添加一个标记图形。
+**说明**：起点标记图形
 
 ## markerEnd
 
@@ -60,7 +60,7 @@ title: LineStyleProps
 
 **是否必须**：false
 
-**说明**：在直线的终点添加一个标记图形。
+**说明**：终点标记图形
 
 ## markerStartOffset
 
@@ -70,7 +70,7 @@ title: LineStyleProps
 
 **是否必须**：false
 
-**说明**：起点标记图形在直线上的偏移量。
+**说明**：起点标记图形在直线上的偏移量
 
 ## markerEndOffset
 
@@ -80,6 +80,6 @@ title: LineStyleProps
 
 **是否必须**：false
 
-**说明**：终点标记图形在直线上的偏移量。
+**说明**：终点标记图形在直线上的偏移量
 
-<embed src="./BaseStyleProps.zh.md"></embed>
+<embed src="../../common/BaseStyleProps.zh.md"></embed>
