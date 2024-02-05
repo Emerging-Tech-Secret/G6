@@ -24,7 +24,7 @@ export const nodeStar: StaticTestCase = async (context) => {
       outerR: 64,
       innerR: 32,
       // label
-      labelText: 'circle node',
+      labelText: 'star node',
       labelFontSize: 14,
       labelFill: 'pink',
       labelPosition: 'bottom',
@@ -68,8 +68,6 @@ export const nodeStar: StaticTestCase = async (context) => {
       iconFill: 'black',
     },
   });
-
-  await canvas.init();
 
   canvas.appendChild(s1);
   canvas.appendChild(s2);
