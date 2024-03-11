@@ -34,48 +34,17 @@ const data = {
 const graph = new Graph({
   container: 'container',
   data,
-  node: {
-    style: {
-      type: 'circle', // 👈🏻 Node shape type.
-      width: 40,
-      height: 40,
-      color: '#1783FF',
-    },
-  },
   edge: {
     style: {
       type: 'line', // 👈🏻 Edge shape type.
-      color: 'rgb(153, 173, 209)',
-      labelText: (d) => d.id,
-      labelBackgroundPadding: 0,
-      labelBackgroundFill: '#fff',
-      labelBackgroundLineWidth: 0,
-      labelBackgroundOpacity: 0.75,
+      labelText: (d: any) => d.id,
       endArrow: true,
-    },
-    state: {
-      active: {
-        halo: true,
-      },
-      selected: {
-        lineWidth: 2,
-        labelFontWeight: 700,
-        halo: true,
-      },
-      highlight: {
-        halo: false,
-        lineWidth: 2,
-        labelFontWeight: 700,
-      },
-      inactive: {
-        color: 'rgb(210, 218, 233)',
-      },
     },
   },
   layout: {
     type: 'radial',
-    unitRadius: 250,
-    linkDistance: 250,
+    unitRadius: 220,
+    linkDistance: 220,
   },
 });
 
