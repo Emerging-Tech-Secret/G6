@@ -48,6 +48,7 @@ export default defineConfig({
       // 头部搜索框配置
       apiKey: '***REMOVED***',
       indexName: 'antv_g6',
+      sort: ['!/api/reference'],
     },
     navs: [
       {
