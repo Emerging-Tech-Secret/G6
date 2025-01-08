@@ -472,6 +472,10 @@ export default defineConfig({
         img: 'https://gw.alipayobjects.com/mdn/rms_2274c3/afts/img/A*TgV-RZDODJIAAAAAAAAAAABkARQnAQ',
       },
     ],
+    petercat: {
+      show: true,
+      token: '***REMOVED***',
+    },
   },
   mfsu: false,
   alias: {
