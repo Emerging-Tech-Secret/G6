@@ -1,23 +1,34 @@
 ---
-title: CubicHorizontal
+title: CubicHorizontal Bezier Curve
 ---
 
-> Before reading this section, please first read the [API - Edge Configuration chapter](/api/elements/edges/base-edge).
+## Overview
 
-Please note that when calculating the control points, the distance on the x-axis is mainly considered, and the change on the y-axis is ignored
+The horizontal cubic Bezier curve is a smooth curve with control points primarily distributed along the horizontal direction, suitable for connecting nodes horizontally.
+
+Use cases:
+
+- Suitable for horizontally laid-out graphs, such as flowcharts and hierarchical diagrams.
+
+- Use when emphasizing horizontal connections is needed.
+
+> Note: When calculating control points, the distance on the x-axis is primarily considered, ignoring changes on the y-axis.
+
+## Online Experience
 
 <embed src="@/common/api/elements/edges/cubic-horizontal.md"></embed>
 
-> If the element has its specific properties, we will list them below. For all generic style attributes, see[BaseEdge](./BaseEdge.en.md)
+## Style Configuration
 
-## style.curveOffset
+> If the element has specific attributes, we will list them below. For all general style attributes, see [BaseEdge](/en/manual/element/build-in/base-edge)
 
-> _number \| [number, number]_ **Default:** `[0, 0]`
+| Attribute     | Description                                                                                                          | Type                   | Default   | Required |
+| ------------- | -------------------------------------------------------------------------------------------------------------------- | ---------------------- | --------- | -------- |
+| curvePosition | Relative position of the control point on the line connecting the two endpoints, ranging from `0-1`.                 | number &#124; number[] | [0.5,0.5] |          |
+| curveOffset   | Distance of the control point from the line connecting the two endpoints, understood as the degree of curve bending. | number &#124; number[] | [0,0]     |          |
 
-The distance of the control point from the line
+## Example
 
-## style.curvePosition
+### Built-in Horizontal Cubic Bezier Curve Edge Effect
 
-> _number \| [number, number]_ **Default:** `[0.5, 0.5]`
-
-The relative position of the control point on the line, ranging from `0-1`
+<Playground path="element/edge/demo/horizontal-cubic.js" rid="default-cubic-horizontal-edge" height='520px'></Playground>
